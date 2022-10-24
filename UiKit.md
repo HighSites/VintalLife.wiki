@@ -1,7 +1,3 @@
-<!-- 01:04:28 - 23/10
-00:30:30 - 23/10
-DONE
-So... -->
 <h1 align="center">Ui Kit processing...</h1>
 <p>At this point, I'm a little disapointed about this project. Ui it was... Unsatisfying. I'm not wining, obviously, I'm just descibing remarcable moments of development processes.</p>
 <p>So, issues I faced:
