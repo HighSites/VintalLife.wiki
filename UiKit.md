@@ -22,7 +22,8 @@
 	</li>
 </ul></p>
 <p>Anyway, there <i>is</i> UiKit, and that a really good start</p>
-<p>And, at the end,  here is my thoughts
+<br>
+<p><h2>And, at the end,  here is my thoughts</h2>
 	<ul>
 		<li>
 			It's a pity, text does not change it size from mobile to desktop. I really liked to implement this calc expressions and watch it smoothly grow from one screen resolution to another. Such a fun)
